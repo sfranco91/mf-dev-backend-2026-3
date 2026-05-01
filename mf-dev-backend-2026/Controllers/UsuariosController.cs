@@ -62,7 +62,7 @@ namespace mf_dev_backend_2026.Controllers
 
                 await HttpContext.SignInAsync(principal, props);
 
-                Redirect("/");
+                return Redirect("/");
             }
             else
             {
